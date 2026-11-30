@@ -22,8 +22,8 @@ This repository aims to answer three questions
   - [Tools](#tools)
   - [Case](#case)
   - [First steps](#first-steps)
-  - [Add ports to the case](#add-ports-to-the-case)
   - [Now its time to start soldering rows and columns matrix](#now-its-time-to-start-soldering-rows-and-columns-matrix)
+  - [Add ports to the case](#add-ports-to-the-case)
   - [Flash pro micros and prepare for final gpio connections](#flash-pro-micros-and-prepare-for-final-gpio-connections)
   - [Final touches](#final-touches)
 - [Gallery](#gallery)
@@ -111,24 +111,6 @@ These are for the left half, for the right one just mirror them in your slicer<b
  * Install all 60 switches into the top case
  * Hot glue switches, it's required since they are not held by anything else
 
-<a id="add-ports-to-the-case"></a>
-#### Add ports to the case
- * Hot glue TRRS jack, reset switch and female to female adapter in their respective cutouts  
-   > **Caution:** because top case is one-piece now, reaching these cutouts with hot glue gun has become impractical compared to Ergo-V-1, so take extra caution here.  
-   > Make sure each part sits correctly in its cutout before the glue cools down, and don't let the glue get inside the ports
-
-   > I suggest that, at first solder wires to the reset switch and TRRS jack and then hot glue them into their respective places, it is much more practical this way  
-   > Also keep in mind that you should use exact same solder pins on trrs jack for both halves
- * Put female jumper ends on the other side of the wires, this way you will plug them on the pro micro pins later instead of soldering
-   <details>
-    <summary>pictures</summary>
-
-    ![trrs_jack_wires](assets/trrs_jack_wires.jpg)
-
-
-    ![ports_wires_with_jumper_ends](assets/ports_wires_with_jumper_ends.jpg)
-   </details>
-
 <a id="now-its-time-to-start-soldering-rows-and-columns-matrix"></a>
 #### Now its time to start soldering rows and columns matrix
 
@@ -163,6 +145,26 @@ These are for the left half, for the right one just mirror them in your slicer<b
 Finished right half should look like this
 ![right_half_matrix](assets/right_half_matrix.jpg)
 
+<a id="add-ports-to-the-case"></a>
+#### Add ports to the case
+> Unlike Ergo-V-1, do this step only after the matrix is done. Because of the one-piece top case, soldering columns and the top row becomes very difficult if the ports are already glued in their places
+
+ * Hot glue TRRS jack, reset switch and female to female adapter in their respective cutouts  
+   > **Caution:** because top case is one-piece now, reaching these cutouts with hot glue gun has become impractical compared to Ergo-V-1, so take extra caution here.  
+   > Make sure each part sits correctly in its cutout before the glue cools down, and don't let the glue get inside the ports
+
+   > I suggest that, at first solder wires to the reset switch and TRRS jack and then hot glue them into their respective places, it is much more practical this way  
+   > Also keep in mind that you should use exact same solder pins on trrs jack for both halves
+ * Put female jumper ends on the other side of the wires, this way you will plug them on the pro micro pins later instead of soldering
+   <details>
+    <summary>pictures</summary>
+
+    ![trrs_jack_wires](assets/trrs_jack_wires.jpg)
+
+
+    ![ports_wires_with_jumper_ends](assets/ports_wires_with_jumper_ends.jpg)
+   </details>
+
 <a id="flash-pro-micros-and-prepare-for-final-gpio-connections"></a>
 #### Flash pro micros and prepare for final gpio connections
 
@@ -176,7 +178,7 @@ Finished right half should look like this
 Now as we made sure both pro micros are working we can attach the USB-C male cable to them and hot glue it on the bottom plate. As shown in the picture below
 ![pro_micro](assets/pro_micro_on_bottom_plate.jpg)
 
-Finally plug column and row jumper wires into the pro micro pins as shown in the [schema](#schm)
+Finally plug column, row and port jumper wires into the pro micro pins as shown in the [schema](#schm)
 <details>
  <summary>You will end up with something like this</summary>
 
