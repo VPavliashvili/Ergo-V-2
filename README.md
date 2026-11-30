@@ -9,7 +9,7 @@ This repository aims to answer three questions
  * How? to build one and flash a firmware
 
 > [!NOTE]
-> AI disclaimer: Ergo-V-2 STL files are made by [Claude](https://claude.ai) based on Ergo-V-1 f3d file, which on its part is based on [Ergo-S-1](https://github.com/wizarddata/Ergo-S-1).  
+> AI disclaimer: Ergo-V-2 STL files are made with help of [Claude](https://claude.ai) based on Ergo-V-1 f3d file, which on its part is based on [Ergo-S-1](https://github.com/wizarddata/Ergo-S-1).  
 > That's also the reason why there are only STL files and no STEP or f3d file here: Claude generated the STL mesh directly instead of modeling it in CAD, so it was not able to provide a STEP file in a sensible way.
 
 <details open>
